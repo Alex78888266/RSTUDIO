@@ -1,0 +1,71 @@
+TABLAS ESTADÍSTICAS
+Tema: Estudiantes de Medicina Humana que trabajan y estudian simultáneamente.
+
+Muestra: 60 estudiantes (datos simulados).
+Tabla 1. Distribución de estudiantes según sexo
+Sexo	Frecuencia (fi)	Porcentaje (%)
+Femenino	33	55.0
+Masculino	27	45.0
+TOTAL	60	100.0
+
+Interpretación: El 55 % de los estudiantes corresponde al sexo femenino y el 45 % al masculino.
+Tabla 2. Distribución según tipo de trabajo
+Tipo de trabajo	Frecuencia (fi)	Porcentaje (%)
+Tiempo parcial	38	63.3
+Tiempo completo	22	36.7
+TOTAL	60	100.0
+
+Interpretación: La mayoría de los estudiantes trabaja a tiempo parcial, representando el 63.3 %.
+Tabla 3. Distribución según horas de trabajo semanal
+Horas trabajadas	Categoría	Frecuencia	Porcentaje
+5-20 horas	Baja	24	40.0 %
+21-35 horas	Moderada	27	45.0 %
+36-50 horas	Alta	9	15.0 %
+TOTAL		60	100 %
+
+Interpretación: El grupo más numeroso trabaja entre 21 y 35 horas semanales, representando el 45 %.
+Tabla 4. Estadísticos descriptivos
+Variable	Media	Desviación estándar	Mínimo	Máximo
+Edad	24.33	3.60	18	30
+Horas de trabajo	24.67	10.21	5	50
+Horas de estudio	16.55	4.27	4	25
+Horas de sueño	6.33	0.94	4.4	8.9
+Promedio académico	15.59	1.68	12.0	18.7
+
+Interpretación: Los estudiantes trabajan aproximadamente 24.67 horas semanales y presentan un promedio académico de 15.59 puntos.
+Tabla 5. Rendimiento académico según horas de trabajo
+Horas de trabajo	Número de estudiantes	Promedio académico
+5-20 horas	24	16.23
+21-35 horas	27	15.67
+36-50 horas	9	13.62
+TOTAL	60	15.59
+
+Interpretación: Se observa que el promedio académico disminuye conforme aumenta la cantidad de horas trabajadas. Esto representa una asociación en los datos simulados, no una relación causal demostrada.
+Tabla 6. Correlación entre horas de trabajo y rendimiento académico
+Indicador estadístico	Resultado
+Correlación de Pearson (r)	-0.532
+Significancia (p)	0.000012
+Número de estudiantes	60
+Nivel de significancia	0.05
+
+Interpretación: Existe una correlación negativa moderada entre las horas de trabajo y el rendimiento académico. En esta base simulada, a mayor cantidad de horas trabajadas, se observa una tendencia a obtener promedios académicos menores.
+Tabla 7. Contraste de hipótesis
+Elemento	Resultado
+Hipótesis nula (H₀)	No existe relación significativa.
+Hipótesis alternativa (H₁)	Existe relación significativa.
+Valor p	0.000012
+Significancia	0.05
+Decisión	Rechazar H₀
+Conclusión	Existe asociación estadísticamente significativa.
+
+Tabla 8. Resumen general de resultados
+N.º	Resultado evaluado	Hallazgo
+1	Sexo predominante	Femenino (55 %)
+2	Tipo de trabajo predominante	Tiempo parcial (63.3 %)
+3	Mayor grupo de horas trabajadas	21-35 horas (45 %)
+4	Promedio de horas de sueño	6.33 horas
+5	Promedio académico general	15.59
+
+
+6	Correlación trabajo-rendimiento	Negativa moderada
+7	Resultado de hipótesis	Significativo
